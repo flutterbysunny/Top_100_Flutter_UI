@@ -69,15 +69,17 @@ Ideal as a **Top Flutter reference project** or production starter app.
 - Dark & Light Theme
 - Error & Network Handling
 - Optimized Performance
+- Full Getx UI
+
 
 ---
 
 ## 🛠 Tech Stack
 - **Flutter** (Latest Stable)
 - **Dart**
-- State Management: GetX / Riverpod / Bloc
+- State Management: GetX / Riverpod / Bloc / Provider
 - Networking: Dio / http
-- Local Storage: SharedPreferences / Hive
+- Local Storage: SharedPreferences / Hive / Box Storage
 - Image Caching: CachedNetworkImage
 - Animations: Lottie / Hero Animations
 

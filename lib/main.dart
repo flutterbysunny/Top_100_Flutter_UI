@@ -1,4 +1,4 @@
-import 'package:day_challenge_100/screens/modern_sign_in_ui.dart';
+import 'package:day_challenge_100/screens/trevel_ui.dart';
 import 'package:flutter/material.dart';
 
 void main() {
@@ -17,7 +17,7 @@ class MainApp extends StatelessWidget {
         primarySwatch: Colors.teal,
         fontFamily: 'Poppins',
       ),
-      home: ModernSignInScreen(),
+      home: TravelMainScreen(),
     );
   }
 }
